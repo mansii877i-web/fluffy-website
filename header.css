@@ -1,0 +1,353 @@
+
+                p{
+                    font-family: Roboto, Arial;
+                    margin-top: 0;
+                    margin-bottom: 0;
+                }
+
+                .search-bar {
+                    display: block;
+                }
+
+                
+                .header{
+                    height: 55px;
+
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+
+                    position: fixed;
+                    left: 0;
+                    right: 0;
+                    top: 0;
+                    background-color: white;
+                    border-bottom-width: 1px;
+                    border-bottom-style: solid;
+                    border-color: rgb(225, 222, 222);
+                    z-index: 100;
+                    cursor: pointer;
+                }
+
+                .first-section{
+                    display: flex;
+                    align-items: center;
+                
+                
+                }
+                .water-melon{
+                    height: 23px;
+                    margin-left: 20px;
+                    margin-right: 24px;
+                    color: rgb(191, 189, 189);
+                }
+                .you-logo{
+                    height: 22px;
+                    margin-right: 24px;
+                }
+
+                .middle-section{
+                    flex: 1;
+                    margin-left: 70px;
+                    margin-right: 35px;
+                    max-width: 500px;
+                    display: flex;
+                    align-items: center;
+                }
+                
+                .search-bar{
+                    flex: 1;
+                    height: 36px;
+                    font-size: 15px;
+                    padding-left: 10px;
+                    padding-right: 1px;
+                    border-style: solid;
+                    border-radius: 2px;
+                    box-shadow: inset 1px 2px 3px rbg(0, 0, 0, 0.02);
+                    background-color: rgb(255, 255, 255);
+                    width: 0;
+                    border-color: rgb(182, 181, 181);
+                    border-width: 1px;
+                }
+                
+                .search-bar::placeholder{
+                    font-family: roboto,arial;
+                    font-size: 15px;
+                }
+
+                .search-button{
+                    height: 39px;
+                    width: 60px;
+                    background-color: rgb(241, 237, 237);
+                    border-width: 1px;
+                    border-style: solid;
+                    margin-left: -1px;
+                    margin-right: 10px;
+                    border-color: rgb(182, 181, 181);
+
+                    position: relative;
+                }
+
+                .search-vr{
+                    height: 26px;
+                margin-top: 4px;
+
+                }
+                .voice-button{
+                    height: 40px;
+                    width: 40px;
+                    border-radius: 20px;
+                    border:none;
+                    background-color: rgb(238, 236, 236);
+                    position: relative;
+                }
+                .voice-search{
+                    height: 26px;
+                    margin-top: 4px;
+                }
+               
+                .vr-text {
+                    position: absolute;
+                    background-color: gray;
+                    padding-top: 6px;
+                    padding-bottom: 6px;
+                    padding-left: 7px;
+                    padding-right: 7px;
+                    color: white;
+                    bottom: -35px;
+                    left: 1px;
+                    opacity: 0;
+                    pointer-events: none;
+                    transition: 0.15s;
+                }
+                 .search-button:hover .vr-text{
+                    opacity: 1;
+                }
+
+            .toot-pick{
+                position: absolute;
+                background-color: gray;
+                white-space: nowrap;
+                padding-bottom: 3px;
+                padding-top: 3px;
+                padding-left: 2px;
+                padding-right: 2px;
+                bottom: -35px;
+                right: -45px;
+                opacity: 0;
+                pointer-events: none;
+                transition: 0.15s;
+            }
+            .voice-button:hover .toot-pick{
+                opacity: 1;
+            }
+            .tu-bag .tee-bag{
+                position: absolute;
+                background-color: gray;
+                white-space: nowrap;
+                padding-bottom: 3px;
+                padding-top: 3px;
+                padding-left: 2px;
+                padding-right: 2px;
+                bottom: -18px;
+                left: -5px;
+                color: white;
+                font-size: 14px;
+                opacity: 0;
+                transition: 0.15s;
+                pointer-events: none;
+            }
+            .tu-bag:hover .tee-bag{
+                opacity: 1;
+            }
+            .teel-bag{
+                position: absolute;
+                background-color: gray;
+                white-space: nowrap;
+                padding-bottom: 3px;
+                padding-top: 3px;
+                padding-left: 2px;
+                padding-right: 2px;
+                bottom: -18px;
+                left: -5px;
+                color: white;
+                font-size: 14px;
+                opacity: 0;
+                transition: 0.15s;
+                pointer-events: none;
+            }
+            .younoti-not:hover .teel-bag{
+                opacity: 1;
+            }
+
+            .end-section{
+                display: flex;
+                width: 180px;
+                align-items: center;
+                justify-content: space-between;
+                flex-shrink: 0;
+                flex-direction: row;
+                position: relative;
+            }
+
+            .you-noti{
+                height: 29px;
+                margin-right: 18px;
+                margin-bottom: 4px;
+                margin-top: 2px;
+            }
+            .younoti-not{
+                position: relative;
+            }
+            .noti-num{
+                position: absolute;
+                background-color: rgb(203, 33, 33);
+                color: white;
+                top: 0;
+                right: 17px;
+                padding-left: 4px;
+                padding-bottom: 2px;
+                padding-right: 4px;
+                padding-top: 3px;
+                font-size: 10px;
+                border-radius: 55px;
+            }
+            .you-up{
+                height: 30px;
+                margin-right: 18px;
+                margin-bottom: 8px;
+                margin-top: 7px;
+            }
+            .log-in{
+                width: 30px;
+                height: 30px;
+                border-radius: 15px;
+                margin-top: -2px;
+                margin-right: 19px;
+            }
+
+            .side-bar{
+            position: fixed;
+            left: 0;
+            bottom: 0;
+            top: 50px;
+            width: 67px;
+            background-color: white;
+            z-index: 200;
+        }
+        .sidebar-link{
+            height: 75px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            cursor: pointer;
+        }
+        .sidebar-link:hover {
+            background-color: lightgray;
+        }
+        .sidebar-link img {
+            width: 25px;
+        }
+        .sidebar-link div{
+            font-size: 11px;
+            white-space: nowrap;
+        }
+                
+    .video-grid-layout{
+        padding-top: 55px;
+        padding-left: 70px;
+        margin-top: 20px;
+        row-gap: 15px;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr ;
+        column-gap: 15px;
+        background-color: rgb(245, 243, 243);
+    }
+     @media (max-width:750px){
+        .video-grid-layout{
+         grid-template-columns:2fr 2fr
+        }
+     }
+     @media(mini-width:751px) and (max-width:999px){
+        .video-grid-layout{
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+
+     }
+     @media (min-width:1000px){
+        .video-grid-layout{
+            grid-template-columns: 4fr 4fr 4fr 4fr;
+        }
+     }
+
+    .video-pre{
+    width: 100%;
+    }
+
+    .thumb{
+        width: 100%;
+    }
+
+    
+    .video-title{
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 10px;
+    font-style:  Roboto, Arial;
+        }
+
+    .video-info{
+    width: 200px; 
+    }
+                
+    .profile-picture{
+        border-radius: 50px;
+        width: 40px;
+        
+        }
+        
+
+    .thumb-row{
+        margin-bottom: 12px;
+        position: relative;
+        }
+         
+        .video-info-grid{
+            display: flex;
+            grid-template-columns: 50px 1fr;
+        }
+        .channel-pic {
+        vertical-align: top; 
+        }
+        
+
+    .video-author{
+        font-size: 14px;
+        margin-bottom: 4px;
+        color: rgb(96, 96, 96);
+        }
+
+    .video-start{
+    font-size: 12px;
+    color: rgb(96, 96, 96);
+    }
+    .right-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 180px; 
+    }
+
+.time-line{
+    background-color: black;
+    color: white;
+    position: absolute;
+    right: 5px;
+    bottom: 9px;
+    padding: 3px;
+    font-style: Roboto, Arial;
+
+}
